@@ -1,2 +1,3 @@
 # OOPS-Interview-Problems
-A curated collection of OOP interview questions, concepts, and examples to help in mastering object-oriented programming fundamentals.
+This repository contains essential object-oriented programming (OOP) concepts, common interview questions, and practical examples.
+It’s designed to help you quickly revise and strengthen your OOP fundamentals for interviews.
